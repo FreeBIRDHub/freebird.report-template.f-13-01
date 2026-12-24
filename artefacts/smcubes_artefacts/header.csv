@@ -1,0 +1,22 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_13.01_X0006,F_13.01,X,0006,Maximum amount of the collateral or guarantee that can be considered,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0009,F_13.01,X,0009,Loans collateralized by immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0010,F_13.01,X,0010,Residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0020,F_13.01,X,0020,Commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0029,F_13.01,X,0029,Other collateralized loans,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0030,F_13.01,X,0030,"Cash, deposits, [debt securities issued]",2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0031,F_13.01,X,0031,Movable property,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0032,F_13.01,X,0032,Equity and debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0041,F_13.01,X,0041,Rest,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0050,F_13.01,X,0050,Financial guarantees received,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_X0055,F_13.01,X,0055,Of which: credit derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0010,F_13.01,Y,0010,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0015,F_13.01,Y,0015,Of which: Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0020,F_13.01,Y,0020,Of which: Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0030,F_13.01,Y,0030,Of which: Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0035,F_13.01,Y,0035,Of which: Small and Medium-sized Enterprises (SMEs),2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0036,F_13.01,Y,0036,Of which: Commercial Real Estate (CRE) loans to small and medium-sized enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0037,F_13.01,Y,0037,Of which: Commercial Real Estate (CRE) loans to non-financial corporations other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0040,F_13.01,Y,0040,Of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0050,F_13.01,Y,0050,Of which: Lending for house purchase,2026-03-01,9999-12-31
+FREEBIRD,F_13.01_Y0060,F_13.01,Y,0060,Of which: Credit for consumption,2026-03-01,9999-12-31

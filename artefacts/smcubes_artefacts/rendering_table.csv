@@ -1,0 +1,2 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_13.01,Breakdown of collateral and guarantees by loans and advances other than held for trading,F_13.01,Breakdown of collateral and guarantees by loans and advances other than held for trading,False,False,False,2026-03-01,9999-12-31
